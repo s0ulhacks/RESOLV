@@ -1,0 +1,28 @@
+{
+  "high_amount_threshold": 565687.48,
+  "avg_amount": 155649.6277408418,
+  "high_velocity_threshold": 2.0,
+  "merchant_risk_threshold": 0.5424364342999423,
+  "fraud_hours": [
+    10,
+    15,
+    11,
+    17,
+    14
+  ],
+  "fraud_channels": [
+    "Mobile",
+    "Web",
+    "POS"
+  ],
+  "risky_merchants": [
+    "Retail",
+    "Transfer",
+    "Grocery",
+    "Electronics",
+    "Transport"
+  ],
+  "avg_velocity_score": 0.681397564553776,
+  "avg_merchant_risk_score": 0.3695883220072287,
+  "avg_composite_risk": 0.1362171548218957
+}

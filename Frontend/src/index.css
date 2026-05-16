@@ -1,0 +1,140 @@
+
+
+/* ── CSS Custom Properties (Design Tokens) ────────────────── */
+:root {
+  /* Fonts */
+  --font-display: 'Bebas Neue', sans-serif;   /* huge headings, logo */
+  --font-body:    'DM Sans', sans-serif;       /* UI text, labels, body */
+  --font-mono:    'JetBrains Mono', monospace; /* numbers, scores, code */
+
+  /* Checkout page palette — dark editorial */
+  --checkout-bg:       #0A0A0F;   /* near-black page background */
+  --checkout-surface:  #111118;   /* card surface */
+  --checkout-border:   #1E1E2E;   /* subtle borders */
+  --checkout-accent:   #C8FF00;   /* electric lime — the ONE accent color */
+  --checkout-accent2:  #00E5FF;   /* cyan for secondary highlights */
+  --checkout-text:     #F0F0F5;   /* primary text on dark bg */
+  --checkout-muted:    #5A5A72;   /* muted text */
+
+  /* Dashboard palette — professional dark */
+  --dash-bg:        #0D0F1A;      /* page background */
+  --dash-panel:     #131520;      /* panel / card background */
+  --dash-border:    #1C2035;      /* panel borders */
+  --dash-accent:    #4F8EF7;      /* cobalt blue accent */
+  --dash-text:      #E8EAF2;      /* primary text */
+  --dash-muted:     #4A4F6A;      /* muted / secondary text */
+  --dash-surface2:  #1A1D2E;      /* slightly lighter surface */
+
+  /* Risk level semantic colors */
+  --risk-low-fg:    #10B981;
+  --risk-low-bg:    #0A2A1E;
+  --risk-low-bd:    #14532D;
+
+  --risk-medium-fg: #F59E0B;
+  --risk-medium-bg: #2A1F08;
+  --risk-medium-bd: #713F12;
+
+  --risk-high-fg:   #EF4444;
+  --risk-high-bg:   #2A0A0A;
+  --risk-high-bd:   #7F1D1D;
+
+  /* Spacing scale */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 48px;
+
+  /* Border radii */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+
+  /* Easing functions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Global Reset ─────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--dash-bg);
+  color: var(--dash-text);
+}
+
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+
+ul, ol {
+  list-style: none;
+}
+
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-16px); }
+  to   { opacity: 1; transform: translateX(0);     }
+}
+
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1;   transform: scale(1);   }
+  50%       { opacity: 0.4; transform: scale(0.8); }
+}
+
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+
+@keyframes arcFill {
+  from { stroke-dashoffset: 314; }
+}
